@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PinWave — Pinterest Video Downloader</title>
+    <meta
+      name="description"
+      content="Download high-quality MP4 videos from any Pinterest pin or pin.it link."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-D-qghYL-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bg1r9V92.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand" aria-label="PinWave home">
+          <span class="brand-mark" aria-hidden="true">PW</span>
+          <span class="brand-name">PinWave</span>
+        </a>
+        <div class="header-meta">
+          <span class="hint-chip">Move cursor to bend contours · Click to ripple</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="hero-section" class="hero-section">
+        <div class="hero-shell">
+          <div id="hero-copy" class="hero-copy">
+            <p class="eyebrow">CYANOTYPE TOPOGRAPHIC DOWNLOADER</p>
+            <h1 id="hero-title" class="hero-title">
+              Download Pinterest videos in original MP4 quality.
+            </h1>
+            <p class="hero-subtitle">
+              Paste any <code>pinterest.com/pin/…</code> or <code>pin.it/…</code> link to extract
+              the cleanest available video stream and save it directly.
+            </p>
+
+            <form id="pin-form" class="pin-form" novalidate>
+              <label class="sr-only" for="pin-url">Pinterest pin URL</label>
+              <div class="input-bar">
+                <input
+                  id="pin-url"
+                  name="url"
+                  type="url"
+                  inputmode="url"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="https://www.pinterest.com/pin/..."
+                  aria-describedby="status-text"
+                  required
+                />
+                <div class="input-actions">
+                  <button
+                    id="paste-btn"
+                    type="button"
+                    class="ghost-btn"
+                    title="Paste link from clipboard"
+                  >
+                    Paste
+                  </button>
+                  <button
+                    id="clear-btn"
+                    type="button"
+                    class="ghost-btn"
+                    hidden
+                    title="Clear link"
+                  >
+                    Clear
+                  </button>
+                  <button id="fetch-btn" type="submit" class="primary-btn">
+                    <span id="fetch-btn-label">Fetch Video</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <div class="status-row">
+              <div id="status-orb" class="status-orb" aria-hidden="true"></div>
+              <p id="status-text" class="status-text" role="status" aria-live="polite">
+                Paste a public Pinterest video link to begin.
+              </p>
+            </div>
+          </div>
+
+          <section
+            id="result-card"
+            class="result-card"
+            aria-label="Resolved video download"
+            hidden
+          >
+            <div class="result-media">
+              <video
+                id="result-video"
+                class="result-video"
+                controls
+                playsinline
+                preload="metadata"
+              ></video>
+            </div>
+
+            <div class="result-body">
+              <div class="result-meta-top">
+                <span id="result-badge" class="quality-badge">MP4 Ready</span>
+                <span id="result-author" class="result-author"></span>
+              </div>
+
+              <h2 id="result-title" class="result-title">Pinterest Video</h2>
+              <p id="result-desc" class="result-desc"></p>
+
+              <div class="variant-group">
+                <span class="variant-label">Available qualities</span>
+                <div id="variant-list" class="variant-list" role="radiogroup" aria-label="Video quality"></div>
+              </div>
+
+              <div class="result-actions">
+                <a
+                  id="download-link"
+                  class="primary-btn download-btn"
+                  href="#"
+                  download
+                >
+                  Download MP4
+                </a>
+                <button id="copy-url-btn" type="button" class="secondary-btn">
+                  Copy Video URL
+                </button>
+                <button id="reset-btn" type="button" class="ghost-btn">
+                  Another Link
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="info-strip" aria-label="Supported links and features">
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>All Pin Links</h3>
+            <p>
+              Works with full <code>pinterest.com/pin/…</code> URLs, regional subdomains, and
+              shortened <code>pin.it/…</code> links.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Highest MP4 First</h3>
+            <p>
+              Automatically ranks extracted streams by resolution so you get the sharpest MP4
+              available with one click.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Direct File Save</h3>
+            <p>
+              Streams through our local proxy with proper download headers so your browser saves
+              the <code>.mp4</code> cleanly.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="owner-pill">OWNER - Arjit Raghuwanshi</div>
+    </footer>
+
+    <div id="toast-stack" class="toast-stack"></div>
+
+  </body>
+</html>

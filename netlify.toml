@@ -1,0 +1,32 @@
+functionsDirectory = "C:\\Users\\arjit\\.gemini\\antigravity\\scratch\\asciify-project\\netlify\\functions"
+functionsDirectoryOrigin = "config"
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "C:\\Users\\arjit\\.gemini\\antigravity\\scratch\\asciify-project\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm run build"
+functions = "C:\\Users\\arjit\\.gemini\\antigravity\\scratch\\asciify-project\\netlify\\functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[functions]
+
+  [functions."*"]
+  node_bundler = "esbuild"
